@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #9abdff;
+}
+
+h1 {
+    text-align: center;
+    color: #00319b;
+   
+}
+
+.galeria {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    overflow-x: auto;
+    justify-content: center;
+    gap: 50px;
+}
+.galeria div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 600px;
+    border-radius: 15px;
+    border: 2px solid #3333332c;
+    padding: 10px;
+    background-color: #fff;
+}
+
+.galeria img {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 10px;  
+}
+
+.galeria figcaption {
+    margin-top: 5px;
+    font-size: 15px;
+    text-align: center;
+    color: #555;
+}
+
+.VIDEO {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.VIDEO iframe {
+    width: 1280px;
+    height: 720px;
+    border: 10px solid #fff;
+}
